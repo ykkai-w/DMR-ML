@@ -217,7 +217,7 @@
             <summary>关于开发者</summary>
             <div class="details-content">
                 <p><strong>ykkai-w</strong>（个人运营）</p>
-                <p><strong>Kai</strong> &middot; CAU 金融学 &amp; 数据科学 在读</p>
+                <p><strong>Kai</strong></p>
                 <hr>
                 <p>联系方式：ykai.w@outlook.com</p>
                 <p>GitHub：github.com/ykkai-w</p>
@@ -665,9 +665,7 @@ document.getElementById('anim-modal').addEventListener('click',function(e){if(e.
         if(summary && summary.textContent.trim() === '关于开发者'){
             var content = el.querySelector('.details-content');
             if(content){
-                content.innerHTML =
-                    '<p><strong>DMR-ML 开发团队</strong></p>' +
-                    '<p>来自中国农业大学（CAU）</p>';
+                content.innerHTML = '<p><strong>DMR-ML 开发团队</strong></p>';
             }
         }
     });
